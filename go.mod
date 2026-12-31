@@ -4,7 +4,7 @@ go 1.26.7
 
 require (
 	github.com/go-faker/faker/v4 v4.12.1
-	github.com/go-openapi/inflect v1.0.1
+	github.com/go-openapi/inflect v1.0.2
 	github.com/jmoiron/sqlx v1.4.0
 	github.com/mattn/go-sqlite3 v1.14.42
 	github.com/onsi/ginkgo/v2 v2.40.1
